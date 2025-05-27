@@ -7,7 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/6a4ee5e5-71d1-43d6-9ef2-4d96f239dd6d)
 
-## Congratulations, you have your account created. 
+Congratulations, you have your account created. 
 
 # Login
 
