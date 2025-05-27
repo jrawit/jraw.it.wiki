@@ -1,1 +1,0 @@
-In this Wiki you will find how to use our app.
