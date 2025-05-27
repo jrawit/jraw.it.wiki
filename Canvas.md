@@ -71,3 +71,12 @@ If you wish to change the color of the background or add some grid lines.
 * Delete all elements of the board.
 
 ![image](https://github.com/user-attachments/assets/d0a4dfc3-3848-42ae-86e8-3fe3e213fd90)
+
+* Edit the title of the canvas.
+
+![image](https://github.com/user-attachments/assets/71ce5f2e-ee75-43f7-8593-927d7083c7ce)
+
+* Go back to the dashboard.
+
+![image](https://github.com/user-attachments/assets/ea36e795-4759-49eb-909f-e7462ad7f9b9)
+
